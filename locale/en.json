@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Handoff card generator",
+    "description": "Sidebar panel: one click distills the current session log into HANDOFF.md (todos, recent requests, changed files, cost summary). In a new session, send \"read HANDOFF.md, then continue from the todos\" to resume without a cold-cache credit waste from switching models."
+  }
+}
